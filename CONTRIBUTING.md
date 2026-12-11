@@ -5,7 +5,7 @@ Thanks for your interest in `android-common`. It's a Jetpack Compose and Kotlin 
 ## Set up
 
 - JDK 21 (Temurin or the JBR bundled with Android Studio)
-- The Android SDK with platform 37 (Android Studio installs it)
+- The Android SDK with platform 37.2 (Android Studio installs it)
 - Open the repo root in Android Studio, or use the Gradle wrapper from a terminal
 
 ## Build and test

@@ -22,7 +22,7 @@ The repo is in its setup stage. There is no public API yet; this file grows as h
 - Gradle Kotlin DSL with the Gradle wrapper. Always run `./gradlew`, never a system `gradle`.
 - JDK 21 to run Gradle; the code compiles to Java 17 bytecode.
 - AGP 9 with built-in Kotlin: modules apply `com.android.library` / `com.android.application` plus `org.jetbrains.kotlin.plugin.compose`, **not** `org.jetbrains.kotlin.android`.
-- `minSdk` 26, `compileSdk` 37.
+- `minSdk` 26, `compileSdk` 37.2 (Compose needs the 37.1+ minor SDK).
 
 Don't upgrade AGP, Gradle or Kotlin as a side effect of other work. Version bumps come in their own PR (Dependabot opens most of them).
 

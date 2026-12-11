@@ -7,7 +7,12 @@ plugins {
 
 android {
     namespace = "dev.torcato.android.common"
-    compileSdk = 37
+    // Compose BOM 2026.12 needs Android 37.1 APIs or newer (a minor SDK release).
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         // 26 (Android 8.0): java.time and java.nio.file without core library desugaring,

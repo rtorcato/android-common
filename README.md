@@ -22,7 +22,7 @@ Jetpack Compose and Kotlin helpers for building native Android apps quicker. It 
 
 ## Requirements
 
-- `minSdk` 26 (Android 8.0), `compileSdk` 37
+- `minSdk` 26 (Android 8.0), `compileSdk` 37.2
 - JDK 21 to build
 
 ## Installation
