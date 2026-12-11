@@ -1,0 +1,25 @@
+.DS_Store
+
+# Gradle
+.gradle/
+build/
+.kotlin/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Never commit signing material or service config with real keys
+*.jks
+*.keystore
+*.p12
+keystore.properties
+google-services.json
+
+# Agents
+.claude/settings.local.json
+.env

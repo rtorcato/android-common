@@ -1,0 +1,39 @@
+{
+  "$schema": "https://docs.torcato.dev/repo-tooling/schemas/lockfile.json",
+  "version": 4,
+  "record": {
+    "config": {
+      "projectName": "1-starscream",
+      "language": "none",
+      "projectType": "node-api",
+      "typescript": {
+        "enabled": false,
+        "config": "base"
+      },
+      "linting": {
+        "tool": "none"
+      },
+      "formatting": {
+        "tool": "none"
+      },
+      "testing": {
+        "framework": "none"
+      },
+      "gitHooks": false,
+      "commitLint": false,
+      "semanticRelease": false,
+      "securityAutomation": false,
+      "bundler": "none",
+      "badges": false,
+      "aiSetup": false
+    },
+    "writtenBy": "@rtorcato/repo-tooling@6.7.2",
+    "writtenAt": "2026-12-11T14:34:56.036Z"
+  },
+  "rules": {
+    "mcp": {
+      "recommended": []
+    },
+    "exceptions": {}
+  }
+}
