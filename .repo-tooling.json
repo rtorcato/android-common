@@ -3,7 +3,7 @@
   "version": 4,
   "record": {
     "config": {
-      "projectName": "1-starscream",
+      "projectName": "android-common",
       "language": "none",
       "projectType": "node-api",
       "typescript": {
