@@ -27,6 +27,8 @@ CI runs the same commands on every pull request.
 
 Dependency and plugin versions go in `gradle/libs.versions.toml`, never inline in a build file.
 
+Gradle verifies every dependency against `gradle/verification-metadata.xml`. When you add or bump one, regenerate it and commit the result; the command and the review rules are in [AGENTS.md](AGENTS.md#dependency-verification).
+
 ## Commits
 
 This repo uses [Conventional Commits](https://www.conventionalcommits.org/): `feat:`, `fix:`, `chore:`, `docs:`, `refactor:`, `test:`, `build:`, `ci:`, `perf:`, `style:`, `revert:`.
