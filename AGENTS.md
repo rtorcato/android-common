@@ -16,6 +16,7 @@ The repo is in its setup stage. There is no public API yet; this file grows as h
 | `sample/` | A demo app that depends on the library. Empty until there are components to show. |
 | `gradle/libs.versions.toml` | The version catalog. Every dependency and plugin version lives here. |
 | `config/detekt/detekt.yml` | detekt overrides on top of the default rules. |
+| `gradle/verification-metadata.xml` | Gradle dependency verification: SHA-256 of every plugin and library artifact. |
 
 ## Toolchain
 
@@ -25,6 +26,16 @@ The repo is in its setup stage. There is no public API yet; this file grows as h
 - `minSdk` 26, `compileSdk` 37.2 (Compose needs the 37.1+ minor SDK).
 
 Don't upgrade AGP, Gradle or Kotlin as a side effect of other work. Version bumps come in their own PR (Dependabot opens most of them).
+
+## Dependency verification
+
+Gradle checks every downloaded plugin and library against `gradle/verification-metadata.xml` and fails the build on a mismatch or an unlisted artifact. Whenever you add or bump a dependency or plugin (Dependabot PRs included), regenerate it and review the diff:
+
+```bash
+./gradlew --write-verification-metadata sha256 --continue spotlessCheck detekt lint testDebugUnitTest :android-common:assembleRelease :sample:assembleDebug
+```
+
+Check that the diff lists only the artifacts you changed, and commit the file with the bump. Never edit checksums by hand to make a failure go away: a mismatch on an artifact you didn't touch is a supply-chain signal, so stop and ask the owner. Gradle only records the artifacts for the OS it ran on (the `aapt2` jar), so the macOS and Windows jars are listed by hand; add them for a new `aapt2` version too.
 
 ## Checks
 
